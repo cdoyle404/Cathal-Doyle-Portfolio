@@ -1,82 +1,80 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <title>My Webpage</title>
-        <link rel="stylesheet" href="../stylesheet.css">
-        <script type="text/javascript" src="../API/script.js"></script>
-    </head>
-    <body class="Main">
-      <div class="content-wrapper">
-        <aside>
-          <nav>
-            <h3>Contents of Page</h3>
-            <ul class="side_nav">
-              <li>Early Career</li>
-              <li>Projects Overview</li>
-              <li>Fun and More</li>
-            </ul>
-          </nav>
-        </aside>
-        <header>
-          <button id="Menu" class="menuB" onclick="buttonClick()"><img src="../menu.jpg" class="menuB"/></button>
-            <nav>
-              <ul>
-                <li><a href="../webpageTemplate.html">Home</a></li>
-                <li><a href="page2.html">Page 2 Holder</a></li>
-                <li><a href="page3DOT.html">F1 Tenth</a></li>
-              </ul>
-            </nav>
-            <h1>F1 Tenth Project</h1>
-          </header>
-          <main class="Page3">
-            <h1>Welcome to Page 33333333 DOT </h1>
-            <p>There will be descriptive stuff that will explain more</p>
-    
-            <hr>
-            <h2 class="THeader">Table of Tables</h2>
-          
-        <table class="F1T">
-            <tr>
-              <th>ToDo List</th>
-              <th>Must be Done</th>
-              <th>Time-Frame</th>
-              <th>Completed</th>
-            </tr>
-            <tr>
-              <td>AEB (Automatic Emergency Braking)</td>
-              <td>Adding this to the Lab1_ws will allow us to push it on the drive tab. Need to understand how we can manage the tag on that!</td>
-              <td>Feb 27th</td>
-              <td>Finished, notes made on the way this works</td>
-            </tr>
-            <tr>
-              <td>Rigid Body Transformations</td>
-              <td>Watch the materials for the week and complete the lab</td>
-              <td>Video Content: 28th<br>Lab: 4th</td>
-            </tr>
-          </table>
-          <h2>This will need to be re-done obviously lol</h2>
-          <p>Just making some changes in some free-time to keep this progressing as needs be. Should be putting more focus into this in the coming weeks, from that we can start adding
-            the CSS to make the page look nice... it will look v nice, get some themes going for this. 
-          </p>
-      
-        <hr>
-        
-        </main>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Notes on an F1TENTH autonomous racing project.">
+    <title>F1TENTH Project | Portfolio</title>
+    <link rel="stylesheet" href="../stylesheet.css">
+    <script src="../API/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav-shell">
+        <a class="brand" href="../index.html" aria-label="Portfolio home">
+          <span class="brand-mark" aria-hidden="true">CD</span>
+          <span>PROJECT PORTFOLIO</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+          <a href="../index.html">Home</a>
+          <a href="page2.html">Projects</a>
+          <a href="page3DOT.html" aria-current="page">F1TENTH</a>
+          <a href="JavascriptP.html">JavaScript lab</a>
+        </nav>
       </div>
-      </body>
-    <footer>
-      <form>
-        <p>Name</p>
-        <input type="text"/>
-        <p>Favourite Page:<br>
-        <input type="radio" name="option">HomeP
-        <input type="radio" name="option">Page2
-        <input type="radio" name="option">page3DOT
-        </p>
-        <p>Feedback:</p>
-        <textarea cols="30" rows="5"></textarea>
-      </form>
-      <button>Submit</button>
+    </header>
+
+    <main class="page-shell">
+      <section class="page-intro">
+        <p class="eyebrow">Project 01 / Robotics</p>
+        <h1>F1TENTH autonomous racing</h1>
+        <p class="lede">A small race car, a big systems problem: understanding how sensing, geometry, and safety come together in autonomous driving.</p>
+        <ul class="tag-list" aria-label="Project topics">
+          <li>Autonomous systems</li>
+          <li>Emergency braking</li>
+          <li>Rigid-body transforms</li>
+        </ul>
+      </section>
+
+      <div class="detail-layout">
+        <article class="prose">
+          <h2>What this project explores</h2>
+          <p>F1TENTH is a platform for learning about autonomous racing. This project page brings together work on vehicle safety and the geometry used to describe how parts of a robotic system relate to one another.</p>
+          <h2>Technical focus</h2>
+          <p>One focus is automatic emergency braking: recognizing when the car should slow down and making that behavior part of the system. Another is rigid-body transformations, which are used to express positions and orientations between coordinate frames.</p>
+          <p>The goal is to understand each component, connect it to the larger system, and document the reasoning and testing as the work progresses.</p>
+          <img class="feature-image" src="../Blended_Expsoure_final.jpg" alt="F1TENTH-style autonomous car on an indoor track">
+          <h2>Work in progress</h2>
+          <p>This portfolio entry is a starting point. Add implementation details, test results, diagrams, and links to the code as each part of the project is ready to share.</p>
+        </article>
+
+        <aside class="info-panel" aria-label="Project summary">
+          <p class="eyebrow">At a glance</p>
+          <dl>
+            <div>
+              <dt>Area</dt>
+              <dd>Robotics &amp; autonomy</dd>
+            </div>
+            <div>
+              <dt>Topics</dt>
+              <dd>Vehicle safety, coordinate frames</dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd>In progress</dd>
+            </div>
+          </dl>
+          <div class="button-row">
+            <a class="button button-secondary" href="page2.html">All projects</a>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>Software &amp; robotics project portfolio</p>
+      <a class="text-link" href="../index.html">Back to home ↑</a>
     </footer>
   </body>
 </html>
