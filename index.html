@@ -1,85 +1,80 @@
-<!DOCTYPE html>
-<html>
-    <head class="Main">
-        <title>My Webpage</title>
-        <link rel="stylesheet" href="stylesheet.css">
-        <script type="text/javascript" src="API/script.js"></script>
-    </head>
-    <body class="Main">
-      <div class="content-wrapper">
-      <aside>
-        <nav>
-          <h3>Contents of Page</h3>
-          <ul class="side_nav">
-            <li>Early Career</li>
-            <li>Projects Overview</li>
-            <li>Fun and More</li>
-          </ul>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A portfolio of software and robotics projects.">
+    <title>Portfolio | Software and Robotics</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <script src="API/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav-shell">
+        <a class="brand" href="index.html" aria-label="Portfolio home">
+          <span>My portfolio</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="Pages/page2.html">Projects</a>
+          <a href="Pages/page3DOT.html">F1TENTH</a>
+          <a href="Pages/JavascriptP.html">JavaScript lab</a>
+          <a href="Pages/ev-charging.html">EV charging</a>
         </nav>
-      </aside>
-    
-      <header>
-        <button id="Menu" class="menuB" onclick="buttonClick()"><img src="menu.jpg" class="menuB"/></button>
-        <nav>
-          <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="Pages/page2.html">Page 2 Holder</a></li>
-            <li><a href="Pages/page3DOT.html">F1 Tenth</a></li>
-          </ul>
-        </nav>
-        <h1>Welcome to my Page</h1>
-      </header>
-      
-     <main>
-        <h1>This will contain the information</h1>
-        <p>There will be descriptive stuff that will explain more</p>
-
-        <hr>
-        <h2>Beginning of the Second Part</h2>
-        <p>More descriptive bits on what is happening in the world of me.</p>
-    
-        
-        <h2>Run that again</h2>
-        <p>More descriptive bits on what is happening in the world of me.</p>
-        
-        <h2>Again Again Again</h2>
-        <p>More descriptive bits on what is happening in the world of me.</p>
-    
-        <hr>
-        <h2>Table of Tables</h2>
-        <table>
-            <tr>
-              <th>Ireland</th>
-              <th>Eire</th>
-              <th>Ireland</th>
-            </tr>
-            <tr>
-              <td>Six Nations</td>
-              <td>Grand Slam</td>
-              <td>Paddys Day</td>
-            </tr>
-            <tr>
-              <td>Every Year</td>
-              <td>On Top</td>
-              <td>COYBIG</td>
-            </tr>
-          </table>
-        </main>
       </div>
+    </header>
 
-    <footer>
-      <form>
-        <p>Name<br>
-        <input type="text"/></p>
-        <p>Favourite Page:<br>
-        <input type="radio" name="option">HomeP
-        <input type="radio" name="option">Page2
-        <input type="radio" name="option">page3DOT
-        </p>
-        <p>Feedback:<br>
-        <textarea cols="30" rows="5"></textarea></p>
-      </form>
-      <button class="submitButton" onclick="buttonClick()">Submit</button>
+    <main class="page-shell">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Software and robotics</p>
+          <h1>Welcome to my portfolio</h1>
+          <p class="lede">I’m learning about software and robotics. Here are some of the projects I’ve worked on.</p>
+          <div class="button-row">
+            <a class="button" href="Pages/page2.html">View my projects</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="Blended_Expsoure_final.jpg" alt="Small autonomous racing car following a track in a robotics lab">
+          <div class="image-caption">F1TENTH autonomous racing project</div>
+        </div>
+      </section>
+
+      <section class="section" id="featured">
+        <div class="section-heading">
+          <div>
+            <h2>Projects</h2>
+          </div>
+          <a class="text-link" href="Pages/page2.html">See all projects</a>
+        </div>
+        <div class="project-grid">
+          <a class="project-card" href="Pages/page3DOT.html">
+            <p class="eyebrow">Robotics</p>
+            <h3>F1TENTH autonomous racing</h3>
+            <p>Work on autonomous vehicle topics including emergency braking and rigid-body transformations.</p>
+            <span class="text-link">View project</span>
+          </a>
+          <a class="project-card" href="Pages/JavascriptP.html">
+            <p class="eyebrow">Web development</p>
+            <h3>Interactive JavaScript lab</h3>
+            <p>A browser demo exploring input, events, and updating a page with JavaScript.</p>
+            <span class="text-link">Try the demo</span>
+          </a>
+          <a class="project-card" href="Pages/ev-charging.html">
+            <p class="eyebrow">Mobility and data</p>
+            <h3>EV charging in Berlin</h3>
+            <p>A project concept for mapping charging plugs with their power, prices, and providers—starting in Berlin.</p>
+            <span class="text-link">View project</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <p>My software and robotics projects</p>
+      <p>Built with HTML, CSS, and JavaScript</p>
     </footer>
   </body>
 </html>

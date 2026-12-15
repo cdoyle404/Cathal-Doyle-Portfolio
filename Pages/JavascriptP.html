@@ -1,100 +1,54 @@
-<!DOCTYPE html>
-<html>
-    <head>
-<h1> This is my heading</h1>
-<h1 id="2"> This is my heading</h1>
-<button onclick="change()">Change me colour</button>
-<h1> This is my heading</h1>
-    </head>
-    <body>
-        <h1 id="result"></h1>
-        <button onclick="greet()"> Click Me!</button>
-        <input id="BOX">
-    </body>
-    <script>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="An interactive JavaScript demo in the project portfolio.">
+    <title>JavaScript Lab | Portfolio</title>
+    <link rel="stylesheet" href="../stylesheet.css">
+    <script src="../API/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav-shell">
+        <a class="brand" href="../index.html" aria-label="Portfolio home">
+          <span>My portfolio</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+          <a href="../index.html">Home</a>
+          <a href="page2.html">Projects</a>
+          <a href="page3DOT.html">F1TENTH</a>
+          <a href="JavascriptP.html" aria-current="page">JavaScript lab</a>
+          <a href="ev-charging.html">EV charging</a>
+        </nav>
+      </div>
+    </header>
 
-        var myVar = "Hello World what is the craic?";
-        var quantity = 3;
-        // Can only use Number, Boolean, String as primitive types.
+    <main class="page-shell">
+      <section class="page-intro">
+        <p class="eyebrow">Web development</p>
+        <h1>JavaScript demo</h1>
+        <p class="lede">A simple example of using a form and JavaScript to update the page.</p>
+      </section>
 
-        document.write(myVar); //Writing to the page. 
-        alert("Hello World"); // popup
+      <section class="demo-panel" aria-labelledby="demo-heading">
+        <h2 id="demo-heading">Enter your name</h2>
+        <p>Submit the form to display a greeting.</p>
+        <form class="demo-form" id="greeting-form">
+          <label for="visitor-name">Your name</label>
+          <input id="visitor-name" name="name" type="text" autocomplete="given-name" placeholder="e.g. Alex" required>
+          <button class="button" type="submit">Submit</button>
+        </form>
+        <p class="demo-result" id="greeting-result" aria-live="polite"></p>
+      </section>
 
-        var num2 = 4;
-        var num3 = 5;
+      <p class="section"><a class="text-link" href="page2.html">Back to projects</a></p>
+    </main>
 
-        var result = num2 + num3 + quantity;
-        document.write(result);
-
-        var myInput;
-        myInput = prompt("Please enter your name!");
-        document.write("Hello " + myInput);
-
-
-        var no1;
-        var no2;
-        no1 = prompt("Please enter your number ;)");
-        no2 = Number(prompt("Please enter your number ;)"));
-        // Both methods for converting the strin input to A NUMBER
-        no1 = Number(no1);
-       
-        document.write(no1 + no2);
-        
-        var score = no1 + no2;
-
-        if (score > 40){
-            document.write("You Passed!");
-        } else {
-            document.write("Try Again!");
-        }
-
-        for (var i = 0; i <= no1; i++){
-            document.write(i + "<br>");
-        }
-        for (var i = 0; i <= no2; i++){
-            document.write(i);
-        }
-
-    </script>
-    <script>
-        function helloWorld(){
-            alert("Hello Function");
-        }
-      //  helloWorld(); Easy way to call the function.
-      // Using the button for the affects... blah blah
-
-
-      function getArea(width, height){
-        document.write(width * height);
-      }
-      document.write("<br>");
-
-      var area = getArea(no1, no2);
-//Allows us to keeps the value ;)
-      function getArea(width, height){
-        return width * height;
-      }
-
-    </script>
-    <script>
-        //DOM
-        var heading = document.getElementById("2").style.innerHTML;
-        var boxentry = document.getElementById("BOX").value;
-
-        function greet(){
-            var grote = document.getElementById("BOX").value;
-            document.getElementById("result").innerHTML = "What's fucking poppin " + grote
-        }
-
-        function change(){
-          //  document.getElementById("2").style.color = "blue";
-          //  document.getElementById("2").style.background = "black";
-          //  document.getElementById("2").style.border = "3px dashed red";
-          // Using the "var par ="" allows us to not keeps using the same long form
-          var par = document.getElementById("2").style;
-          par.background = "black"
-          par.color = "blue";
-          par.border = "3px dashed red";
-        }
-    </script>
+    <footer class="site-footer">
+      <p>My software and robotics projects</p>
+      <a class="text-link" href="../index.html">Home</a>
+    </footer>
+  </body>
 </html>
