@@ -313,8 +313,7 @@ h3 {
   margin-bottom: 18px;
 }
 
-.info-panel,
-.demo-panel {
+.info-panel {
   border: 1px solid var(--line);
   border-radius: 4px;
   background: var(--surface);
@@ -345,40 +344,6 @@ h3 {
   border: 1px solid var(--line);
   border-radius: 4px;
   object-fit: cover;
-}
-
-.demo-panel {
-  max-width: 620px;
-}
-
-.demo-form {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 10px;
-  margin-top: 20px;
-}
-
-.demo-form label {
-  grid-column: 1 / -1;
-  font-weight: 700;
-}
-
-.demo-form input {
-  min-width: 0;
-  min-height: 42px;
-  border: 1px solid #aeb8c6;
-  border-radius: 4px;
-  background: var(--surface);
-  color: var(--text);
-  font: inherit;
-  padding: 7px 10px;
-}
-
-.demo-result {
-  min-height: 1.6em;
-  margin: 14px 0 0;
-  color: var(--text);
-  font-weight: 700;
 }
 
 .site-footer {
@@ -448,15 +413,247 @@ h3 {
 }
 
 @media (max-width: 480px) {
-  .demo-form {
-    grid-template-columns: 1fr;
-  }
-
-  .demo-form label {
-    grid-column: auto;
-  }
-
   .site-footer {
     flex-direction: column;
+  }
+}
+
+.cv-page {
+  max-width: 860px;
+  padding-top: 40px;
+}
+
+.cv-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 32px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--line);
+}
+
+.cv-header h1 {
+  margin-bottom: 6px;
+  color: var(--accent);
+}
+
+.cv-role {
+  margin-bottom: 20px;
+  color: var(--muted);
+  font-size: 1.15rem;
+}
+
+.cv-contact {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cv-contact li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin: 0;
+}
+
+.cv-contact strong {
+  min-width: 96px;
+}
+
+.cv-actions {
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-top: 42px;
+}
+
+.cv-section {
+  margin-top: 34px;
+}
+
+.cv-section > h2 {
+  margin-bottom: 18px;
+  border-bottom: 2px solid var(--accent);
+  color: var(--accent);
+  font-size: 1rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.cv-section > p,
+.cv-entry li,
+.cv-card > p:last-child,
+.cv-education p {
+  color: var(--muted);
+}
+
+.cv-skills {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+}
+
+.cv-skill {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+  gap: 16px;
+}
+
+.cv-skill dt {
+  font-weight: 700;
+}
+
+.cv-skill dd {
+  margin: 0;
+  color: var(--muted);
+}
+
+.cv-entry {
+  margin-bottom: 28px;
+}
+
+.cv-entry-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.cv-entry-heading h3,
+.cv-education h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.cv-entry-heading h3 span,
+.cv-date,
+.cv-tags,
+.cv-muted {
+  color: var(--muted);
+}
+
+.cv-entry-heading > p,
+.cv-date {
+  flex: 0 0 auto;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.cv-entry ul,
+.cv-languages {
+  margin: 8px 0 0;
+  padding-left: 22px;
+}
+
+.cv-entry li,
+.cv-languages li {
+  margin: 5px 0;
+}
+
+.cv-card {
+  margin-bottom: 12px;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--surface);
+}
+
+.cv-card h3 {
+  margin-bottom: 2px;
+  font-size: 1.05rem;
+}
+
+.cv-card p {
+  margin-bottom: 6px;
+}
+
+.cv-card p:last-child {
+  margin-bottom: 0;
+}
+
+.cv-tags,
+.cv-muted {
+  font-size: 0.92rem;
+}
+
+.cv-education {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.cv-education p {
+  margin: 2px 0 0;
+}
+
+.cv-education .cv-date {
+  margin-top: 3px;
+}
+
+@media (max-width: 700px) {
+  .cv-header {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .cv-actions {
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .cv-contact,
+  .cv-skill {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+
+  .cv-entry-heading,
+  .cv-education {
+    flex-direction: column;
+    gap: 3px;
+  }
+}
+
+@media print {
+  body {
+    min-width: 0;
+    background: #fff;
+    color: #000;
+    font-size: 10pt;
+  }
+
+  .site-header,
+  .site-footer,
+  .cv-actions {
+    display: none;
+  }
+
+  .cv-page {
+    width: 100%;
+    max-width: none;
+    min-height: 0;
+    padding: 0;
+  }
+
+  .cv-section {
+    margin-top: 22px;
+  }
+
+  .cv-entry,
+  .cv-card,
+  .cv-education {
+    break-inside: avoid;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
   }
 }
